@@ -1,6 +1,6 @@
 # Leads com dono e cadência humanizada — automações de marketing e vendas na JR Consultoria
 
-> Duas frentes que conduzo como gerente de marketing da JR Consultoria (empresa júnior da UFPR): um **rodízio automático que entrega cada lead novo a um consultor e avisa o gerente** (em uso desde 20/11/2026), e uma **cadência que avisa o consultor na hora de falar com o lead**, para a conversa continuar humana e o time se desenvolver (também em uso). Resultado até agora: **+40% de diagnósticas marcadas**.
+> Duas frentes que conduzo como gerente de marketing da JR Consultoria (empresa júnior da UFPR): um **rodízio automático que entrega cada lead novo a um consultor e avisa o gerente** (em uso desde 20/11/2026), e uma **cadência que avisa o consultor na hora de falar com o lead**, para a conversa continuar humana e o time se desenvolver (também em uso). Resultado até agora: **+40% de diagnósticas marcadas na quinzena de 14/11 a 30/11**.
 
 **👤 Autor:** Ricardo Gasparelo · [Portfólio](https://githubiogithubio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ricardo-gasparelo-212381380/)
 
@@ -89,7 +89,7 @@ O objetivo não é só distribuir leads, é fazer os consultores melhorarem com 
 
 ## Resultado até agora
 
-- **+40% no número de diagnósticas marcadas** (reuniões de diagnóstico com clientes em potencial), segundo o acompanhamento da área comercial
+- **+40% no número de diagnósticas marcadas** (reuniões de diagnóstico com clientes em potencial) **na quinzena de 14/11 a 30/11**, segundo o acompanhamento da área comercial
 
 Os demais indicadores ainda estão sendo medidos, por isso não os apresento. O que estou registrando:
 
