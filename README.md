@@ -1,13 +1,13 @@
 # Leads com dono e cadência humanizada — automações de marketing e vendas na JR Consultoria
 
-> Duas frentes que conduzo como gerente de marketing da JR Consultoria (empresa júnior da UFPR): um **rodízio automático que entrega cada lead novo a um consultor e avisa o gerente** (em uso desde 20/11/2026), e uma **cadência desenhada para avisar o consultor na hora de falar com o lead**, para a conversa continuar humana e o time se desenvolver (em implantação).
+> Duas frentes que conduzo como gerente de marketing da JR Consultoria (empresa júnior da UFPR): um **rodízio automático que entrega cada lead novo a um consultor e avisa o gerente** (em uso desde 20/11/2026), e uma **cadência que avisa o consultor na hora de falar com o lead**, para a conversa continuar humana e o time se desenvolver (também em uso). Resultado até agora: **+40% de diagnósticas marcadas**.
 
 **👤 Autor:** Ricardo Gasparelo · [Portfólio](https://githubiogithubio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ricardo-gasparelo-212381380/)
 
 | Frente | Status |
 |---|---|
 | Rodízio de leads entre consultores, com aviso ao gerente | 🟢 em uso desde 20/11/2026 |
-| Cadência humanizada com prazos e repasse | 🟡 desenhada, em implantação |
+| Cadência humanizada com prazos e repasse | 🟢 em uso |
 | Desenvolvimento do time (relatório, feedback, biblioteca de mensagens) | 🔵 proposta |
 
 ---
@@ -37,9 +37,9 @@ flowchart LR
   B --> D[Aviso ao gerente<br/>dados do cliente + responsável]
 ```
 
-## 2. Cadência humanizada (desenhada, em implantação)
+## 2. Cadência humanizada (em uso)
 
-O desenho tem dois fluxos que andam juntos.
+O fluxo tem duas partes que andam juntas. Os prazos abaixo são os de referência do desenho e podem ser ajustados com o uso.
 
 **Fluxo do consultor (cobrança interna)**
 
@@ -87,9 +87,11 @@ O objetivo não é só distribuir leads, é fazer os consultores melhorarem com 
 - **Visibilidade sem cobrança.** O gerente sabe de cada lead e de quem ficou com ele sem precisar perguntar.
 - **Ritmo pela necessidade.** O prazo e o primeiro passo dependem do tipo de lead, e não de um calendário igual para todos.
 
-## Como vou medir
+## Resultado até agora
 
-Ainda **não há resultados medidos**, e por isso não os apresento. O plano é registrar, desde antes das mudanças:
+- **+40% no número de diagnósticas marcadas** (reuniões de diagnóstico com clientes em potencial), segundo o acompanhamento da área comercial
+
+Os demais indicadores ainda estão sendo medidos, por isso não os apresento. O que estou registrando:
 
 | Métrica | Como medir |
 |---|---|
@@ -99,7 +101,7 @@ Ainda **não há resultados medidos**, e por isso não os apresento. O plano é 
 | Tempo economizado do gerente | estimativa dele, antes e depois do repasse manual |
 | Consultores usando | quantos receberam e trataram leads no mês |
 
-Com 2 a 4 semanas de registro, dá para comparar de forma honesta o "antes" e o "depois".
+Com algumas semanas de registro, dá para comparar de forma honesta o "antes" e o "depois".
 
 ## Onde essa ideia serve fora da JR
 
